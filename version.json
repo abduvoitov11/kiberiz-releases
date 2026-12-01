@@ -1,11 +1,11 @@
 {
-  "version_code": 72417,
-  "versionCode": 72417,
-  "version_name": "14.5.6",
-  "versionName": "14.5.6",
-  "download_url": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.5.6/kiberiz4.apk",
-  "downloadUrl": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.5.6/kiberiz4.apk",
-  "changelog": "🛠️ KiberIz v14.5.6: Bot tokeni orqali kirishda chiqayotgan 400 INPUT_METHOD_INVALID xatosi tuzatildi! ✅ auth.importBotAuthorization MTProto konstruktori rasmiy 0x67a3ff2c ID ga yangilandi. ✅ Mavjud akkountlar saqlanib qolgan holda @BotFather tokeni bilan to‘g‘ridan-to‘g‘ri kirish ishlaydi.",
-  "sha256": "001e9281ed99ab5248583387762dedf184d948103143833b1287201b17ee5f96",
+  "version_code": 72418,
+  "versionCode": 72418,
+  "version_name": "14.5.7",
+  "versionName": "14.5.7",
+  "download_url": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.5.7/kiberiz4.apk",
+  "downloadUrl": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.5.7/kiberiz4.apk",
+  "changelog": "🚀 KiberIz v14.5.7:\n✅ Botga yozilgan yangi xabarlar endi chat ro‘yxatida (DialogsActivity) ko‘rinadi — MTProto updates.getState va getDifference ishga tushirildi.\n✅ Ilova ichidagi yangilanish tekshiruvi (OTA) CDN keshisiz darhol GitHub Releases orqali yangi versiyani aniqlaydi.",
+  "sha256": "2b2fe942f4d795fc42ddac02cc88e364758847d9a48ef67fa2094913b424daa7",
   "size_bytes": 93008999
 }
