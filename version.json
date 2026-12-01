@@ -1,11 +1,11 @@
 {
-  "version_code": 72415,
-  "versionCode": 72415,
-  "version_name": "14.5.4",
-  "versionName": "14.5.4",
-  "download_url": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.5.4/kiberiz4.apk",
-  "downloadUrl": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.5.4/kiberiz4.apk",
-  "changelog": "🛠️ KiberIz v14.5.4: Ilova ikonkasi ko'rinmay qolish xatosi to'liq bartaraf etildi va barcha logotiplar markazlashtirildi! ✅ Launcher adaptive, monoxrom (Material You) va Settings vektor ikonkalari Android API 24+ formatida qayta kompilatsiya qilindi. ✅ Barcha 8 ta ikonka (Falcon, Classic, Wolf, Matrix, Titanium, Gold, Sakura, Glacier) asosiy markaziy qismi bilan yumaloq va kvadrat shakllarda aniq o'rtaga joylashtirildi. ✅ Splash ekrani, Intro, bildirishnomalar, QR markazi va sozlamalar sarlavhasi logotiplari markazlashuvi to'g'rilandi.",
-  "sha256": "a05c4ee05b9344b0c0af29b49a9b8b9e1a6fb82bb11a32780cfe8c16dab3b7f2",
-  "size_bytes": 92992615
+  "version_code": 72416,
+  "versionCode": 72416,
+  "version_name": "14.5.5",
+  "versionName": "14.5.5",
+  "download_url": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.5.5/kiberiz4.apk",
+  "downloadUrl": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.5.5/kiberiz4.apk",
+  "changelog": "🤖 KiberIz v14.5.5: To‘liq Pro Bot Login tizimi qo‘shildi (mavjud akkauntlar log out bo‘lmaydi)! ✅ Kirish ekrani, Sozlamalar -> Akkaunt (Add Account tagida) va Akkaunt almashtirgichda «Bot tokeni bilan kirish» tugmalari. ✅ @BotFather tokeni formatini tekshirish, faol Webhook diagnostikasi va 1 bosishda o‘chirish imkoniyati. ✅ Bot rejimida lokal chat keshlash, ID/@username orqali istalgan chatga kirish (Bot Hub) va BOT_METHOD_INVALID xatolaridan himoya.",
+  "sha256": "d4803efe464618f2fa153ab403cbd3a6668260fa834397970b7e99cd97979233",
+  "size_bytes": 93008999
 }
