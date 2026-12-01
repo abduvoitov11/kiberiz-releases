@@ -1,11 +1,11 @@
 {
-  "version_code": 72413,
-  "versionCode": 72413,
-  "version_name": "14.5.2",
-  "versionName": "14.5.2",
-  "download_url": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.5.2/kiberiz4.apk",
-  "downloadUrl": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.5.2/kiberiz4.apk",
-  "changelog": "🚀 KiberIz v14.5.2: Ikonka tanlanganda ilova to'liq va uzluksiz o'tishi ta'minlandi! 8 ta to'liq kiber-ikonkalar: 🦅 Falcon (Lochin), 🛡️ Classic (Qalqon), 🐺 Cyber Wolf (Ko‘k Bo‘ri), 🟢 Matrix Cyber-Stealth (Hacker), 🤍 Titanium Minimalist (Apple Clean), 👑 Imperial Gold (VIP Toj), 🌸 Sakura Blossom (Romantik Qalb), va 🧊 Frostbite Glacier (Kriogen Muz). Har bir ikonka tanlanganda launcher ramzi, ochilishdagi jonli Launch Logo neon animatsiyasi, va Sozlamalar/Menyu sarlavhalari avtomatik moslashadi. OTA yangilanishlarni tekshirish (In-App Updater) tizimi to'liq barqarorlashtirildi.",
-  "sha256": "78bf27545261ddf6ed4547e1a5b2bafa3df63e1baa58d72d7e786cb7493757fe",
-  "size_bytes": 97838183
+  "version_code": 72414,
+  "versionCode": 72414,
+  "version_name": "14.5.3",
+  "versionName": "14.5.3",
+  "download_url": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.5.3/kiberiz4.apk",
+  "downloadUrl": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.5.3/kiberiz4.apk",
+  "changelog": "🚀 KiberIz v14.5.3: Tanlangan ikonka endi ilova va bildirishnomalarning barcha qismlarida to'liq aks etadi! ✅ NotificationsService doimiy bildirishnomasi tanlangan ikonkaga jonli o'tadi. ✅ Barcha xabar/guruh/summary/TON/VoIP/fon xizmatlari bildirishnomalari hamda Recents (TaskDescription) tanlangan ikonkani ko'rsatadi. ✅ Material You monoxrom launcher ikonkasi, status bar belgisi va sozlamalar sarlavhasi KiberIz Cyber Shield bilan to'liq yangilandi.",
+  "sha256": "2e7b93208c5797f275a0bbf975048dc089e1708a97f9a23e075ca937dc6d4cc5",
+  "size_bytes": 97862759
 }
