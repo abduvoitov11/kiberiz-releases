@@ -1,11 +1,11 @@
 {
-  "version_code": 72416,
-  "versionCode": 72416,
-  "version_name": "14.5.5",
-  "versionName": "14.5.5",
-  "download_url": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.5.5/kiberiz4.apk",
-  "downloadUrl": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.5.5/kiberiz4.apk",
-  "changelog": "🤖 KiberIz v14.5.5: To‘liq Pro Bot Login tizimi qo‘shildi (mavjud akkauntlar log out bo‘lmaydi)! ✅ Kirish ekrani, Sozlamalar -> Akkaunt (Add Account tagida) va Akkaunt almashtirgichda «Bot tokeni bilan kirish» tugmalari. ✅ @BotFather tokeni formatini tekshirish, faol Webhook diagnostikasi va 1 bosishda o‘chirish imkoniyati. ✅ Bot rejimida lokal chat keshlash, ID/@username orqali istalgan chatga kirish (Bot Hub) va BOT_METHOD_INVALID xatolaridan himoya.",
-  "sha256": "d4803efe464618f2fa153ab403cbd3a6668260fa834397970b7e99cd97979233",
+  "version_code": 72417,
+  "versionCode": 72417,
+  "version_name": "14.5.6",
+  "versionName": "14.5.6",
+  "download_url": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.5.6/kiberiz4.apk",
+  "downloadUrl": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.5.6/kiberiz4.apk",
+  "changelog": "🛠️ KiberIz v14.5.6: Bot tokeni orqali kirishda chiqayotgan 400 INPUT_METHOD_INVALID xatosi tuzatildi! ✅ auth.importBotAuthorization MTProto konstruktori rasmiy 0x67a3ff2c ID ga yangilandi. ✅ Mavjud akkountlar saqlanib qolgan holda @BotFather tokeni bilan to‘g‘ridan-to‘g‘ri kirish ishlaydi.",
+  "sha256": "001e9281ed99ab5248583387762dedf184d948103143833b1287201b17ee5f96",
   "size_bytes": 93008999
 }
