@@ -1,11 +1,11 @@
 {
-  "version_code": 72414,
-  "versionCode": 72414,
-  "version_name": "14.5.3",
-  "versionName": "14.5.3",
-  "download_url": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.5.3/kiberiz4.apk",
-  "downloadUrl": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.5.3/kiberiz4.apk",
-  "changelog": "🚀 KiberIz v14.5.3: Tanlangan ikonka endi ilova va bildirishnomalarning barcha qismlarida to'liq aks etadi! ✅ NotificationsService doimiy bildirishnomasi tanlangan ikonkaga jonli o'tadi. ✅ Barcha xabar/guruh/summary/TON/VoIP/fon xizmatlari bildirishnomalari hamda Recents (TaskDescription) tanlangan ikonkani ko'rsatadi. ✅ Material You monoxrom launcher ikonkasi, status bar belgisi va sozlamalar sarlavhasi KiberIz Cyber Shield bilan to'liq yangilandi.",
-  "sha256": "2e7b93208c5797f275a0bbf975048dc089e1708a97f9a23e075ca937dc6d4cc5",
-  "size_bytes": 97862759
+  "version_code": 72415,
+  "versionCode": 72415,
+  "version_name": "14.5.4",
+  "versionName": "14.5.4",
+  "download_url": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.5.4/kiberiz4.apk",
+  "downloadUrl": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.5.4/kiberiz4.apk",
+  "changelog": "🛠️ KiberIz v14.5.4: Ilova ikonkasi ko'rinmay qolish xatosi to'liq bartaraf etildi va barcha logotiplar markazlashtirildi! ✅ Launcher adaptive, monoxrom (Material You) va Settings vektor ikonkalari Android API 24+ formatida qayta kompilatsiya qilindi. ✅ Barcha 8 ta ikonka (Falcon, Classic, Wolf, Matrix, Titanium, Gold, Sakura, Glacier) asosiy markaziy qismi bilan yumaloq va kvadrat shakllarda aniq o'rtaga joylashtirildi. ✅ Splash ekrani, Intro, bildirishnomalar, QR markazi va sozlamalar sarlavhasi logotiplari markazlashuvi to'g'rilandi.",
+  "sha256": "a05c4ee05b9344b0c0af29b49a9b8b9e1a6fb82bb11a32780cfe8c16dab3b7f2",
+  "size_bytes": 92992615
 }
