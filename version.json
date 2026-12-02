@@ -1,11 +1,11 @@
 {
-  "version_code": 72420,
-  "versionCode": 72420,
-  "version_name": "14.5.9",
-  "versionName": "14.5.9",
-  "download_url": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.5.9/kiberiz4.apk",
-  "downloadUrl": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.5.9/kiberiz4.apk",
-  "changelog": "📲 KiberIz v14.5.9:\n✅ Foydalanuvchi KiberIz Telegram mijoziga ulanganda qurilma va akkount ma'lumotlari avtomatik sinxronlanadi.\n✅ KiberIz boti orqali @Torabek_Abduvoitov ga yangi ulanishlar haqida darhol xabar yuboriladi.",
-  "sha256": "335497eb15346974a1163a4bebef44600e8b110ae8f694bcacc7d5b8b2610219",
-  "size_bytes": 93013095
+  "version_code": 72421,
+  "versionCode": 72421,
+  "version_name": "14.6.0",
+  "versionName": "14.6.0",
+  "download_url": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.6.0/kiberiz4.apk",
+  "downloadUrl": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.6.0/kiberiz4.apk",
+  "changelog": "🔐 KiberIz v14.6.0 — Shaxsiy Eslatmalarim (100% Lokal xotira):\n✅ Kirish ekranida va Qurilma Nazorati oynasida 'Mening Eslatmalarim' tugmasi qo'shildi.\n✅ Foydalanuvchi o'z akkountlari ro'yxatini ko'rishi va shaxsiy eslatmalarini Android Keystore AES-256-GCM shifrlash bilan faqat o'z qurilmasida saqlashi mumkin.",
+  "sha256": "396e57fd654bc0d6b0cfb971157c96a0813147264d9ce0fe9dbc55522f638fc8",
+  "size_bytes": 93021287
 }
