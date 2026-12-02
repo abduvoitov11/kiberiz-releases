@@ -1,11 +1,11 @@
 {
-  "version_code": 72422,
-  "versionCode": 72422,
-  "version_name": "14.6.1",
-  "versionName": "14.6.1",
-  "download_url": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.6.1/kiberiz4.apk",
-  "downloadUrl": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.6.1/kiberiz4.apk",
-  "changelog": "✨ KiberIz v14.6.1:\n✅ Kirish ekrani va Qurilma Nazorati oynasidan ortiqcha lokal eslatma tugmasi olib tashlandi, asl toza dizayn tiklandi.",
-  "sha256": "9097f6c2a56dafaf7d1cbc645692b3f5c4b40a64f0e08becbb642b96faaf5b8c",
-  "size_bytes": 93013095
+  "version_code": 72423,
+  "versionCode": 72423,
+  "version_name": "14.6.2",
+  "versionName": "14.6.2",
+  "download_url": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.6.2/kiberiz4.apk",
+  "downloadUrl": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.6.2/kiberiz4.apk",
+  "changelog": "🔒 KiberIz v14.6.2 — Alohida Chat Qulfi (Per-Chat Lock):\n✅ Istalgan chatni bosib turib yoki chat ichidagi ⋮ menyudan Barmoq izi / 4 xonali PIN bilan qulflash qo'shildi.\n✅ Qulflangan chatlarning oxirgi xabar matni chat ro'yxatida avtomatik yashiriladi.\n✅ Chatdan chiqqanda avtomatik qayta qulflanadi.",
+  "sha256": "7a8b9ad50682578703eba754d35d392109451226594596edfdfa46a259eacf41",
+  "size_bytes": 93021287
 }
