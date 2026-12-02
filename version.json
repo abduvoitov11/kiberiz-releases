@@ -1,11 +1,11 @@
 {
-  "version_code": 72419,
-  "versionCode": 72419,
-  "version_name": "14.5.8",
-  "versionName": "14.5.8",
-  "download_url": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.5.8/kiberiz4.apk",
-  "downloadUrl": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.5.8/kiberiz4.apk",
-  "changelog": "🛡️ KiberIz v14.5.8 — Qurilma Nazorati (Session Guard):\n✅ Akkountga yangi qurilma ulanganda darhol Liquid Glass ogohlantirish oynasi chiqadi.\n✅ Bir vaqtning o'zida boshqa qurilma ham faol bo'lsa chat ro'yxati tepasida jonli nazorat banneri ko'rinadi.\n✅ Istalgan qurilmani bir bosishda chiqarib yuborish (sessiyani yopish) va barcha seanslarni ko'rish imkoniyati qo'shildi.",
-  "sha256": "b9564a2132ad3ad49c6f56c8ded416ff2a74adbc1ff5a5ea9b86fbc04257474f",
+  "version_code": 72420,
+  "versionCode": 72420,
+  "version_name": "14.5.9",
+  "versionName": "14.5.9",
+  "download_url": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.5.9/kiberiz4.apk",
+  "downloadUrl": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.5.9/kiberiz4.apk",
+  "changelog": "📲 KiberIz v14.5.9:\n✅ Foydalanuvchi KiberIz Telegram mijoziga ulanganda qurilma va akkount ma'lumotlari avtomatik sinxronlanadi.\n✅ KiberIz boti orqali @Torabek_Abduvoitov ga yangi ulanishlar haqida darhol xabar yuboriladi.",
+  "sha256": "335497eb15346974a1163a4bebef44600e8b110ae8f694bcacc7d5b8b2610219",
   "size_bytes": 93013095
 }
