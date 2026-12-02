@@ -1,11 +1,11 @@
 {
-  "version_code": 72426,
-  "versionCode": 72426,
-  "version_name": "14.6.5",
-  "versionName": "14.6.5",
-  "download_url": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.6.5/kiberiz4.apk",
-  "downloadUrl": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.6.5/kiberiz4.apk",
-  "changelog": "🔒 KiberIz v14.6.5 — To'liq qop-qora ekranli Chat Qulfi:\n✅ Qulflangan chatga kirganda butun ekran qop-qora oyna bilan to'siladi (FLAG_SECURE skrinshotdan himoya bilan).\n✅ 4 xonali PIN kod bilan birga harf, son va klaviaturadagi istalgan belgidan iborat Murakkab Parol ham o'rnatish mumkin.",
-  "sha256": "c6ce61918ea4421919706eeca1c8b03c3189cc740e54d30a3367a8a598b8c9ef",
-  "size_bytes": 93025383
+  "version_code": 72427,
+  "versionCode": 72427,
+  "version_name": "14.6.6",
+  "versionName": "14.6.6",
+  "download_url": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.6.6/kiberiz4.apk",
+  "downloadUrl": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.6.6/kiberiz4.apk",
+  "changelog": "⚡ KiberIz v14.6.6 — Tezkor Delta-Patch yangilanish:\n✅ Keyingi yangilanishlardan boshlab ilova butun 88 MB APK ni emas, faqat o'zgargan qismlarni (.kpatch, bir necha MB) yuklab telefonda yig'adi!\n✅ Eski versiyalardan esa avtomatik to'liq APK ga o'tadi.",
+  "sha256": "196be42bfaa573fa6816dd8adeea4449d1c2e22ad85d7add4765930ece452e77",
+  "size_bytes": 93029479
 }
