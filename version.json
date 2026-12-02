@@ -1,11 +1,11 @@
 {
-  "version_code": 72427,
-  "versionCode": 72427,
-  "version_name": "14.6.6",
-  "versionName": "14.6.6",
-  "download_url": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.6.6/kiberiz4.apk",
-  "downloadUrl": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.6.6/kiberiz4.apk",
-  "changelog": "⚡ KiberIz v14.6.6 — Tezkor Delta-Patch yangilanish:\n✅ Keyingi yangilanishlardan boshlab ilova butun 88 MB APK ni emas, faqat o'zgargan qismlarni (.kpatch, bir necha MB) yuklab telefonda yig'adi!\n✅ Eski versiyalardan esa avtomatik to'liq APK ga o'tadi.",
-  "sha256": "196be42bfaa573fa6816dd8adeea4449d1c2e22ad85d7add4765930ece452e77",
+  "version_code": 72428,
+  "versionCode": 72428,
+  "version_name": "14.6.7",
+  "versionName": "14.6.7",
+  "download_url": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.6.7/kiberiz4.apk",
+  "downloadUrl": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.6.7/kiberiz4.apk",
+  "changelog": "🛡️ KiberIz v14.6.7 — Real-vaqtli kuchaytirilgan Chat Qulfi:\n✅ Chat ichidan 'Chatni qulflash' bosilgan zahoti chat darhol yopiladi va blokka tushadi.\n✅ Orqaga qaytib qayta kirish, preview orqali ko'rish va fon rejimidan qaytishda ham to'liq qop-qora ekranli qulf majburiy tekshiriladi.",
+  "sha256": "eb4aafe0dba1a48fcc7c365484326b26b681474b160c0ccd7bb38133b2980354",
   "size_bytes": 93029479
 }
