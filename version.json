@@ -1,11 +1,11 @@
 {
-  "version_code": 72424,
-  "versionCode": 72424,
-  "version_name": "14.6.3",
-  "versionName": "14.6.3",
-  "download_url": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.6.3/kiberiz4.apk",
-  "downloadUrl": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.6.3/kiberiz4.apk",
-  "changelog": "🛠️ KiberIz v14.6.3:\n✅ v14.6.2 dagi DialogCell (chat ro'yxati) ochilishidagi registr to'qnashuvi tuzatildi — ilova endi barqaror ishlaydi.\n✅ Alohida Chat Qulfi (Barmoq izi + 4 xonali PIN) to'liq faol.",
-  "sha256": "16f8f583459d09c1a474c9ad1af8f41341a0006e680c8cf2f30e00302afe0971",
+  "version_code": 72425,
+  "versionCode": 72425,
+  "version_name": "14.6.4",
+  "versionName": "14.6.4",
+  "download_url": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.6.4/kiberiz4.apk",
+  "downloadUrl": "https://github.com/abduvoitov11/kiberiz-releases/releases/download/v14.6.4/kiberiz4.apk",
+  "changelog": "🔒 KiberIz v14.6.4:\n✅ Shaxsiy chatlar, guruhlar va kanallarda ham chat ichidagi ⋮ menyuda 'Chatni qulflash' bandi chiqadi.\n✅ Chat ro'yxatida chatni bosib turganda (tepa ⋮ menyuda va preview menyuda) ham 'Chatni qulflash / ochish' bandi qo'shildi.",
+  "sha256": "0e9d28f5f30dc204bc6d1dfd3d8383d6f51d8cd5ab1f75e4aa3cdb4dd1ef5cef",
   "size_bytes": 93021287
 }
